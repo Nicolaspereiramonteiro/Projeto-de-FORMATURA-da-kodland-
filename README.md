@@ -4,7 +4,7 @@
 
 **Qual é o nome do projeto?**
 
-O Alerta Climático
+O Alerta Climático.
 
 **Qual problema relacionado às mudanças climáticas o projeto pretende abordar?**
 
